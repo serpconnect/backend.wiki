@@ -30,19 +30,17 @@ collection = {}
 ```
     // All routes below require admin access --> requests will return 401 if user isn't logged in or isn't admin
    
-    Check if user has admin privileges:
-        GET /v1/admin --> 200 (text): authorization ok
+    GET /v1/admin --> 200 (text): authorization ok
+        Check if user has admin privileges
 
-    Get submitted entries pending approval or dismissal:
-        GET /v1/admin/pending --> 200 (json): [entry, ..., entry]
+    GET /v1/admin/pending --> 200 (json): [entry, ..., entry]
+        Get submitted entries pending approval or dismissal
 
-    Accept or reject pending entries:
-        Requires a form parameter "entry" to identify the entry modify.
-        Both endpoints below will return 401 if "entry" isn't specified.
+    POST /v1/admin/accept-entry entry=entry-id --> 200 (text): ok | 401 (text): Must specify entry parameter
+        Accept a pending entry
 
-        POST /v1/admin/accept-entry --> 200 (text): ok
-
-        POST /v1/admin/reject-entry --> 200 (text): ok
+    POST /v1/admin/reject-entry entry=entry-id --> 200 (text): ok | 401 (text): Must specify entry parameter
+        Reject a pending entry
 
     Change a user's trust level:
         Requires two form parameters, "email" and "trust".
