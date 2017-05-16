@@ -1,15 +1,6 @@
 Welcome to the connect wiki!
 
-This wiki details how the backend/server component of the connect project works, along with development and contribution guidelines.
+This wiki is generally not used for documentation. If you are looking for documentation please head over to [read-the-docs](http://serpconnect.rtfd.io).
 
-Get started
------------
- - [[development|development]]
- - [[contributing|contributing]]
- - [[testing|testing]]
-
-Specifications
---------------
- - [[the public api|api]]
- - [[trust levels|trust]]
- - [[terminology|words]]
+## Links
+ - [read-the-docs](http://serpconnect.rtfd.io)
